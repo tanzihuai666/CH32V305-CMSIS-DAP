@@ -1,0 +1,536 @@
+{
+  "parts": [
+    {
+      "ref": "J1",
+      "name": "={Manufacturer Part}",
+      "device": "TYPE-C16PIN",
+      "footprint": "USB-C-SMD_TYPE-C16PIN",
+      "pins": {
+        "1": "GND",
+        "2": "GND",
+        "3": "GND",
+        "4": "GND",
+        "A1B12": "GND",
+        "A4B9": "VBUS",
+        "A5": "CC1",
+        "A6": "USB_DP",
+        "A7": "USB_DM",
+        "A8": "",
+        "B5": "CC2",
+        "B6": "USB_DP",
+        "B7": "USB_DM",
+        "B8": "",
+        "B4A9": "VBUS",
+        "B1A12": "GND"
+      }
+    },
+    {
+      "ref": "D1",
+      "name": "={Manufacturer Part}",
+      "device": "USBLC6-2SC6_C7519",
+      "footprint": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+      "pins": {
+        "1": "USB_DM",
+        "2": "GND",
+        "3": "USB_DP",
+        "4": "USB_DP",
+        "5": "VBUS",
+        "6": "USB_DM"
+      }
+    },
+    {
+      "ref": "R1",
+      "name": "={Value}",
+      "device": "RMC06035.1K1%N",
+      "footprint": "R0603",
+      "pins": {
+        "1": "CC1",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R2",
+      "name": "={Value}",
+      "device": "RMC06035.1K1%N",
+      "footprint": "R0603",
+      "pins": {
+        "1": "CC2",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "U2",
+      "name": "={Manufacturer Part}",
+      "device": "AP2112K-3.3TRG1",
+      "footprint": "SOT-25-5_L2.9-W1.6-P0.95-LS2.8-BL",
+      "pins": {
+        "1": "VBUS",
+        "2": "GND",
+        "3": "VBUS",
+        "4": "",
+        "5": "3V3"
+      }
+    },
+    {
+      "ref": "C3",
+      "name": "={Value}",
+      "device": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C4",
+      "name": "={Value}",
+      "device": "CL10A475KO8NNNC",
+      "footprint": "C0603",
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C5",
+      "name": "={Value}",
+      "device": "CL10A475KO8NNNC",
+      "footprint": "C0603",
+      "pins": {
+        "1": "VBUS",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "X1",
+      "name": "={Value}",
+      "device": "X322512MSB4SI",
+      "footprint": "CRYSTAL-SMD_4P-L3.2-W2.5-BL",
+      "pins": {
+        "1": "XI",
+        "2": "GND",
+        "3": "XO",
+        "4": "GND"
+      }
+    },
+    {
+      "ref": "C1",
+      "name": "={Value}",
+      "device": "CL10C330JB8NNNC",
+      "footprint": "C0603",
+      "pins": {
+        "1": "XI",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C2",
+      "name": "={Value}",
+      "device": "CL10C330JB8NNNC",
+      "footprint": "C0603",
+      "pins": {
+        "1": "XO",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "U1",
+      "name": "CH32V305FBP6",
+      "device": "CH32V305FBP6",
+      "footprint": "TSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL",
+      "pins": {
+        "1": "RESET_N",
+        "2": "V_SNS",
+        "3": "TX3",
+        "4": "RX3",
+        "5": "AUX_EN",
+        "6": "",
+        "7": "",
+        "8": "",
+        "9": "",
+        "10": "HOLD_N",
+        "11": "NRST",
+        "12": "LED_N",
+        "13": "DIO",
+        "14": "3V3",
+        "15": "CLK",
+        "16": "USB_DM",
+        "17": "USB_DP",
+        "18": "GND",
+        "19": "XI",
+        "20": "XO"
+      }
+    },
+    {
+      "ref": "J2",
+      "name": "={Manufacturer Part}",
+      "device": "CSEC102-0502A001C1AC",
+      "footprint": "HDR-SMD_5P-P1.27-V-F-LS3.5_HX-PM1.27-1X5P",
+      "pins": {
+        "1": "VTREF",
+        "2": "SWDIO",
+        "3": "SWCLK",
+        "4": "NRST",
+        "5": "GND"
+      }
+    },
+    {
+      "ref": "R5",
+      "name": "={Value}",
+      "device": "RMCF0603FT22R0",
+      "footprint": "R0603",
+      "pins": {
+        "1": "DIO",
+        "2": "SWDIO"
+      }
+    },
+    {
+      "ref": "R6",
+      "name": "={Value}",
+      "device": "RMCF0603FT22R0",
+      "footprint": "R0603",
+      "pins": {
+        "1": "CLK",
+        "2": "SWCLK"
+      }
+    },
+    {
+      "ref": "R9",
+      "name": "={Value}",
+      "device": "0603WAF1002T5E",
+      "footprint": "R0603",
+      "pins": {
+        "1": "VTREF",
+        "2": "V_SNS"
+      }
+    },
+    {
+      "ref": "R10",
+      "name": "={Value}",
+      "device": "0603WAF1002T5E",
+      "footprint": "R0603",
+      "pins": {
+        "1": "V_SNS",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C8",
+      "name": "={Value}",
+      "device": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "pins": {
+        "1": "V_SNS",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R3",
+      "name": "={Value}",
+      "device": "0603WAF1002T5E",
+      "footprint": "R0603",
+      "pins": {
+        "1": "3V3",
+        "2": "HOLD_N"
+      }
+    },
+    {
+      "ref": "R4",
+      "name": "={Value}",
+      "device": "0603WAF1002T5E",
+      "footprint": "R0603",
+      "pins": {
+        "1": "3V3",
+        "2": "RESET_N"
+      }
+    },
+    {
+      "ref": "SW1",
+      "name": "={Manufacturer Part}",
+      "device": "TS-1088R-02026",
+      "footprint": "SW-SMD_L3.9-W3.0-P4.45",
+      "pins": {
+        "1": "HOLD_N",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "SW2",
+      "name": "={Manufacturer Part}",
+      "device": "TS-1088R-02026",
+      "footprint": "SW-SMD_L3.9-W3.0-P4.45",
+      "pins": {
+        "1": "RESET_N",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C6",
+      "name": "={Value}",
+      "device": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "pins": {
+        "1": "RESET_N",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "J3",
+      "name": "={Manufacturer Part}",
+      "device": "PM1.27-1x3PLT-H4.3-R",
+      "footprint": "HDR-SMD_3P-P1.27-V-F-LS3.5_HX-PM1.27-1X3P",
+      "pins": {
+        "1": "UART_TX",
+        "2": "UART_RX",
+        "3": "GND"
+      }
+    },
+    {
+      "ref": "R11",
+      "name": "={Value}",
+      "device": "0603WAF2200T5E",
+      "footprint": "R0603",
+      "pins": {
+        "1": "TX3",
+        "2": "UART_TX"
+      }
+    },
+    {
+      "ref": "R12",
+      "name": "={Value}",
+      "device": "0603WAF2200T5E",
+      "footprint": "R0603",
+      "pins": {
+        "1": "RX3",
+        "2": "UART_RX"
+      }
+    },
+    {
+      "ref": "R7",
+      "name": "={Value}",
+      "device": "0603WAF1001T5E",
+      "footprint": "R0603",
+      "pins": {
+        "1": "3V3",
+        "2": "LED_A"
+      }
+    },
+    {
+      "ref": "D2",
+      "name": "={Manufacturer Part}",
+      "device": "KT-0603R",
+      "footprint": "LED-SMD_L1.6-W0.8-R-RD",
+      "pins": {
+        "1": "LED_A",
+        "2": "LED_N"
+      }
+    },
+    {
+      "ref": "U3",
+      "name": "TPS22919DCKR",
+      "device": "TPS22919DCKR",
+      "footprint": "SC-70-6_L2.2-W1.3-P0.65-LS2.1-BR",
+      "pins": {
+        "1": "3V3",
+        "2": "GND",
+        "3": "AUX_EN",
+        "4": "",
+        "5": "",
+        "6": "AUX_3V3"
+      }
+    },
+    {
+      "ref": "R8",
+      "name": "={Value}",
+      "device": "0603WAF1002T5E",
+      "footprint": "R0603",
+      "pins": {
+        "1": "AUX_EN",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C7",
+      "name": "={Value}",
+      "device": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "pins": {
+        "1": "AUX_3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "J4",
+      "name": "={Manufacturer Part}",
+      "device": "PZ1.27-1x2PLT-L7.2-R Pin header",
+      "footprint": "HDR-SMD_2P-P1.27-V-M-LS4.2-R1",
+      "pins": {
+        "1": "AUX_3V3",
+        "2": "GND"
+      }
+    }
+  ],
+  "nets": {
+    "GND": [
+      "J1.1",
+      "J1.2",
+      "J1.3",
+      "J1.4",
+      "J1.A1B12",
+      "J1.B1A12",
+      "D1.2",
+      "R1.2",
+      "R2.2",
+      "U2.2",
+      "C3.2",
+      "C4.2",
+      "C5.2",
+      "X1.2",
+      "X1.4",
+      "C1.2",
+      "C2.2",
+      "U1.18",
+      "J2.5",
+      "R10.2",
+      "C8.2",
+      "SW1.2",
+      "SW2.2",
+      "C6.2",
+      "J3.3",
+      "U3.2",
+      "R8.2",
+      "C7.2",
+      "J4.2"
+    ],
+    "VBUS": [
+      "J1.A4B9",
+      "J1.B4A9",
+      "D1.5",
+      "U2.1",
+      "U2.3",
+      "C5.1"
+    ],
+    "CC1": [
+      "J1.A5",
+      "R1.1"
+    ],
+    "USB_DP": [
+      "J1.A6",
+      "J1.B6",
+      "D1.3",
+      "D1.4",
+      "U1.17"
+    ],
+    "USB_DM": [
+      "J1.A7",
+      "J1.B7",
+      "D1.1",
+      "D1.6",
+      "U1.16"
+    ],
+    "CC2": [
+      "J1.B5",
+      "R2.1"
+    ],
+    "3V3": [
+      "U2.5",
+      "C3.1",
+      "C4.1",
+      "U1.14",
+      "R3.1",
+      "R4.1",
+      "R7.1",
+      "U3.1"
+    ],
+    "XI": [
+      "X1.1",
+      "C1.1",
+      "U1.19"
+    ],
+    "XO": [
+      "X1.3",
+      "C2.1",
+      "U1.20"
+    ],
+    "RESET_N": [
+      "U1.1",
+      "R4.2",
+      "SW2.1",
+      "C6.1"
+    ],
+    "V_SNS": [
+      "U1.2",
+      "R9.2",
+      "R10.1",
+      "C8.1"
+    ],
+    "TX3": [
+      "U1.3",
+      "R11.1"
+    ],
+    "RX3": [
+      "U1.4",
+      "R12.1"
+    ],
+    "AUX_EN": [
+      "U1.5",
+      "U3.3",
+      "R8.1"
+    ],
+    "HOLD_N": [
+      "U1.10",
+      "R3.2",
+      "SW1.1"
+    ],
+    "NRST": [
+      "U1.11",
+      "J2.4"
+    ],
+    "LED_N": [
+      "U1.12",
+      "D2.2"
+    ],
+    "DIO": [
+      "U1.13",
+      "R5.1"
+    ],
+    "CLK": [
+      "U1.15",
+      "R6.1"
+    ],
+    "VTREF": [
+      "J2.1",
+      "R9.1"
+    ],
+    "SWDIO": [
+      "J2.2",
+      "R5.2"
+    ],
+    "SWCLK": [
+      "J2.3",
+      "R6.2"
+    ],
+    "UART_TX": [
+      "J3.1",
+      "R11.2"
+    ],
+    "UART_RX": [
+      "J3.2",
+      "R12.2"
+    ],
+    "LED_A": [
+      "R7.2",
+      "D2.1"
+    ],
+    "AUX_3V3": [
+      "U3.6",
+      "C7.1",
+      "J4.1"
+    ]
+  },
+  "stats": {
+    "parts": 32,
+    "nets": 26,
+    "pins": 113
+  }
+}

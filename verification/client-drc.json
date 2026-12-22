@@ -1,0 +1,10 @@
+{
+  "tool": "EasyEDA Pro / LCEDA Pro desktop CLI",
+  "version": "4.1.128",
+  "project": "CH32V305_DAP_RevA.eprj3",
+  "copperRebuildCount": 2,
+  "copperRebuildError": null,
+  "passed": true,
+  "violationCount": 0,
+  "note": "Sanitized summary only. Raw client output with session IDs and local paths is intentionally excluded."
+}

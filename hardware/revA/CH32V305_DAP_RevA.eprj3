@@ -1,0 +1,72 @@
+{
+  "name": "CH32V305_DAP_RevA",
+  "owner_uuid": "7541fa778a334185a0a57c38340b9154",
+  "creator_uuid": "7541fa778a334185a0a57c38340b9154",
+  "created_at": "2026-12-12 22:40:13",
+  "updated_at": "2026-12-13 00:28:13",
+  "modifier_uuid": "7541fa778a334185a0a57c38340b9154",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "",
+  "branch_uuid": "",
+  "pcb_count": 1,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "594ccb706048e496": {
+        "uuid": "594ccb706048e496",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "5d85fe26fb476601": {
+        "uuid": "5d85fe26fb476601",
+        "name": "Schematic1",
+        "board": "594ccb706048e496",
+        "source": "",
+        "version": "1797086432947",
+        "updateTime": 1797086432947
+      }
+    },
+    "sheets": {
+      "7eeddde421160554": {
+        "uuid": "7eeddde421160554",
+        "title": "P1",
+        "schematic_uuid": "5d85fe26fb476601",
+        "zIndex": 1,
+        "source": "",
+        "version": "1797086432947",
+        "updateTime": 1797086432947
+      }
+    },
+    "pcbs": {
+      "14bb7f4b4efcb4d3": {
+        "uuid": "14bb7f4b4efcb4d3",
+        "title": "DAP",
+        "board": "594ccb706048e496",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1797908414562",
+        "updateTime": 1797908414562
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "7541fa778a334185a0a57c38340b9154"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "",
+    "settings": {}
+  }
+}
